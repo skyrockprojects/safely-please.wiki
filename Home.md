@@ -179,3 +179,9 @@ Don't worry if it doesn't make much sense. We need to write code to turn the car
 **`moveFoward()` function**: Moves the wheels forwards.
 
 **`turnLeft()` function**: Moves the left side wheels backwards and right side wheels forward. The `turnRight()` function does the opposite.
+
+#### 6.3.1 Calculating distance
+
+**How does it work?**: The sensor sends out a pulse when `Trig` pin is set to high. The `Echo` pin, upon receiving the echo, is set to high. Once it stops receiving the echo, it is set back to low. Arduino provides a function `pulseIn()` which turns a timer on as soon as `Echo` is set high. The timer turns off once the value changes to low. The function returns the time between the two events.
+
+**Calculating distance from time**: We know the speed of sound and time taken for the sound wave to hit the obstacle and return. Using these two quantities we can calculate the distance of the obstacle from the car.
