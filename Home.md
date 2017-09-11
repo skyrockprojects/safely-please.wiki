@@ -62,6 +62,14 @@ HC-SR04 has four pins (VCC, Trig, Echo, GND or Ground) which are connected to Ar
 Arduino can talk to `.ino` files via Arduino IDE. You should have Arduino IDE installed on your laptop for this project. Once the code in `.ino` file(s) is written, it needs to be uploaded to the Arduino device. Once that's done, it will start executing the code.
 
 #### 5.3 Arduino → L298N
+| Arduino Pin | L298N Pin     |
+| :------------- | :------------- |
+| 5       | ENA       |
+| 2       | IN1       |
+| 3       | IN2       |
+| 4       | IN3       |
+| 7       | IN4       |
+
 
 #### 5.4 L298N → Motors
 Here's how L298N connects to the four motors:
@@ -69,8 +77,11 @@ Here's how L298N connects to the four motors:
 
 Image source: https://filderbaer.files.wordpress.com/2014/12/figure-5-1-l298n.png
 
+Two pins from MotorA are connected to left wheels (front and rear).
+Two pins from MotorB are connected to right wheels (front and rear).
+
 #### 5.5 Motors → Wheels
-Motors are mechanically connected to the wheels.  
+Motors are mechanically connected to the wheels.
 
 ---
 
