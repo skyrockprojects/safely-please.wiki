@@ -65,6 +65,7 @@ Arduino can talk to `.ino` files via Arduino IDE. You should have Arduino IDE in
 | Arduino Pin | L298N Pin     |
 | :------------- | :------------- |
 | 5       | ENA       |
+| 6       | ENB       |
 | 2       | IN1       |
 | 3       | IN2       |
 | 4       | IN3       |
@@ -96,8 +97,85 @@ What does our code do? It does the following:
 
 Let's take a look at each step in detail:
 
+#### 6.1 Specifying pin modes of Arduino
 
+#### Connections between Arduino and L298N
+```c++
+int IN1=2;
+int IN2=3;
+int IN3=4;
+int IN4=7;
+int ENA=5;
+int ENB=6;
+```
 
----
+#### Connections between Arduino and L298N
+```c++
+int trig = 9;
+int echo = 8;
+```
 
-## 7. Running the car
+#### 6.2 Setting up `pinModes` and `digitalWrites`
+
+This is a one-time setup and is done under `setup()` function like so:
+
+```c++
+void setup(){  
+  pinMode(ENA,OUTPUT);
+  pinMode(ENB,OUTPUT);
+  pinMode(IN1,OUTPUT);
+  pinMode(IN2,OUTPUT);
+  pinMode(IN3,OUTPUT);
+  pinMode(IN4,OUTPUT);
+
+  pinMode (trig, OUTPUT);
+  pinMode (echo, INPUT);
+
+  Serial.begin(9600);
+  digitalWrite(ENA, HIGH);
+  digitalWrite(ENB, HIGH);
+}
+```
+
+#### 6.3 Loop over logic to move/stop/turn car
+
+This needs to be called continuously and is done under `loop()` function like so:
+
+```c++
+void loop(){
+
+  //Ultrasonic
+  if(Distance()>=40){
+    stopMotor(false);
+    moveFoward();      
+    }
+  else if(Distance()<50){
+    Serial.println("STOP");
+    stopMotor(true);
+    delay(20);
+
+    stopMotor(false);
+    Serial.println("BACK");
+    moveBackward();
+    delay(20);
+    stopMotor(true);
+
+    Serial.println("DETECT");
+    stopMotor(false);
+    detect();
+    delay(20);
+    stopMotor(true);
+  }
+```
+
+Don't worry if it doesn't make much sense. We need to write code to turn the car left/right or stop it. All of this code is written under different functions like so:
+
+**`Distance()` function**: Calculates distance of car from the obstacle. It sends out a pulse and calculates time taken to receive an echo back.
+
+**`stopMotor(boolean r)` function**: Stops the motor if `r` is `true`.
+
+**`moveBackward()` function**: Moves the wheels backwards.
+
+**`moveFoward()` function**: Moves the wheels forwards.
+
+**`turnLeft()` function**: Moves the left side wheels backwards and right side wheels forward. The `turnRight()` function does the opposite.
