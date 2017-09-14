@@ -65,11 +65,11 @@ Arduino can talk to `.ino` files via Arduino IDE. You should have Arduino IDE in
 | Arduino Pin | L298N Pin     |
 | :------------- | :------------- |
 | 5       | ENA       |
-| 6       | ENB       |
 | 2       | IN1       |
 | 3       | IN2       |
 | 4       | IN3       |
 | 7       | IN4       |
+| 6       | ENB       |
 
 
 #### 5.4 L298N → Motors
