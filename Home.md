@@ -53,7 +53,7 @@ HC-SR04 has four pins (VCC, Trig, Echo, GND or Ground) which are connected to Ar
 
 | HC-SR04 pin | Connected to Arduino pin     |
 | :------------- | :------------- |
-| VCC       | VCC       |
+| VCC       | 5V       |
 | GND       | GND       |
 | Trig       | Digital Pin 8       |
 | Echo       | Digital Pin 9       |
