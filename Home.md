@@ -11,8 +11,8 @@ Welcome! In this project, we will build a car that moves on its own. It can dete
 | L298N (1)      | ![](https://github.com/skyrockprojects/safely-please/blob/master/images/L298n_Keyes.jpg)       |
 | HC-SR04 sensor (1)       | ![](https://github.com/skyrockprojects/safely-please/blob/master/images/HC-SR04.jpg)       |
 | Bread Board (1)       | ![](http://img.dxcdn.com/productimages/sku_121534_2.jpg)       |
-| Wires | ![](https://github.com/skyrockprojects/safely-please/blob/master/images/wires.jpg) |
-| Screws | ![](https://github.com/skyrockprojects/safely-please/blob/master/images/screws.png) |
+| Wires(4r4b) | ![](https://github.com/skyrockprojects/safely-please/blob/master/images/wires.jpg) |
+| Screws(3) | ![](https://github.com/skyrockprojects/safely-please/blob/master/images/screws.png) |
 
 
 ---
