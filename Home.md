@@ -7,7 +7,8 @@ Welcome! In this project, we will build a car that moves on its own. It can dete
 | Name     | How it looks like     |
 | :------------- | :------------- |
 | Wheels + motor (4)       | ![](https://github.com/skyrockprojects/safely-please/blob/master/images/TTTyre.jpg)       |
-| AA*4 Battery holder (2)       | ![](https://github.com/skyrockprojects/safely-please/blob/master/images/4-x-aa-battery-holder.jpg)       |
+| AA*4 Battery holder without DC outlet       | ![](https://github.com/skyrockprojects/safely-please/blob/master/images/4-x-aa-battery-holder.jpg)       |
+| AA*4 Battery holder with DC outlet       | ![](https://github.com/skyrockprojects/safely-please/blob/master/images/image3.JPG)       |
 | L298N (1)      | ![](https://github.com/skyrockprojects/safely-please/blob/master/images/L298n_Keyes.jpg)       |
 | HC-SR04 sensor (1)       | ![](https://github.com/skyrockprojects/safely-please/blob/master/images/HC-SR04.jpg)       |
 | Bread Board (1)       | ![](http://img.dxcdn.com/productimages/sku_121534_2.jpg)       |
