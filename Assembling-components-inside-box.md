@@ -24,7 +24,7 @@ You can place the empty holders first and once they are in place, put in the bat
 
 We then place another cover on top. This is what it looks like:
 
-![](https://github.com/skyrockprojects/safely-please/blob/master/images/top_cover.JPG)
+![](https://github.com/skyrockprojects/safely-please/blob/master/images/top_cover.jpg)
 
 ---
 
