@@ -6,6 +6,7 @@ Welcome! In this project, we will build a car that moves on its own. It can dete
 ## 2. Items you should have
 | Name     | How it looks like     |
 | :------------- | :------------- |
+| Male to female jumper wires (6) | ![](https://github.com/skyrockprojects/safely-please/blob/master/images/image1.JPG) |
 | Wheels + motor (4)       | ![](https://github.com/skyrockprojects/safely-please/blob/master/images/TTTyre.jpg)       |
 | AA*4 Battery holder without DC outlet       | ![](https://github.com/skyrockprojects/safely-please/blob/master/images/4-x-aa-battery-holder.jpg)       |
 | AA*4 Battery holder with DC outlet       | ![](https://github.com/skyrockprojects/safely-please/blob/master/images/image3.JPG)       |
