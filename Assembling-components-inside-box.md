@@ -52,7 +52,7 @@ We then place another cover on top. This is what it looks like:
 
 ---
 
-All the wires should come out of the ellipse-shaped hole in the center. Take L298N out of the center hold. Place Arduino device and L298N micro-controller into the slots like so:
+All the wires should come out of the ellipse-shaped hole in the center. Take L298N out of the center hole. Place Arduino device and L298N micro-controller into the slots like so:
 
 ![](https://github.com/skyrockprojects/safely-please/blob/master/images/image8.JPG)
 
