@@ -4,13 +4,13 @@ Place the upper layer on the car, and check the screw holes.
 With right direction, you can screw properly.
     
 But with wrong direction, it will miss connect and may look like this:
-![](https://github.com/skyrockprojects/safely-please/blob/master/images/image33.JPG)    
+![](https://github.com/skyrockprojects/safely-please/blob/master/images/image33.JPG)      
 
 ### Connect wires to the motor
-![](https://github.com/skyrockprojects/safely-please/blob/master/images/image35.JPG)
-![](https://github.com/skyrockprojects/safely-please/blob/master/images/image37.JPG)
-![](https://github.com/skyrockprojects/safely-please/blob/master/images/image38.JPG)
-![](https://github.com/skyrockprojects/safely-please/blob/master/images/image39.JPG)
+![](https://github.com/skyrockprojects/safely-please/blob/master/images/image35.JPG)    
+![](https://github.com/skyrockprojects/safely-please/blob/master/images/image37.JPG)    
+![](https://github.com/skyrockprojects/safely-please/blob/master/images/image38.JPG)    
+![](https://github.com/skyrockprojects/safely-please/blob/master/images/image39.JPG)    
 ![](https://github.com/skyrockprojects/safely-please/blob/master/images/image40.JPG)
 
 #### Soldering makes it more solid.
