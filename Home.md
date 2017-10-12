@@ -113,7 +113,7 @@ int ENA=5;
 int ENB=6;
 ```
 
-#### Connections between Arduino and L298N
+#### Connections between Arduino and Ultrasonic
 ```c++
 int trig = 9;
 int echo = 8;
