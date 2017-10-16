@@ -59,8 +59,8 @@ HC-SR04 has four pins (VCC, Trig, Echo, GND or Ground) which are connected to Ar
 | :------------- | :------------- |
 | VCC       | 5V       |
 | GND       | GND       |
-| Trig       | Digital Pin 8       |
-| Echo       | Digital Pin 9       |
+| Trig       | Digital Pin 9       |
+| Echo       | Digital Pin 8       |
 
 #### 5.2 Arduino → Logic in `.ino` file(s) → Arduino
 Arduino can talk to `.ino` files via Arduino IDE. You should have Arduino IDE installed on your laptop for this project. Once the code in `.ino` file(s) is written, it needs to be uploaded to the Arduino device. Once that's done, it will start executing the code.
